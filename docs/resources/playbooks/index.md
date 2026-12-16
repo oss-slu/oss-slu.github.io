@@ -12,9 +12,9 @@ Each playbook provides operational guidance, curriculum resources, and instructi
 
 Course content and GitHub Project issues for the undergraduate CS Capstone experiential learning course.
 
-## [Developing OSS Products](https://github.com/oss-slu/course_dossp)
+## [Software Product Engineering Leadership](https://github.com/oss-slu/course_spel)
 
-Course material and automation system for DOSSP, the graduate-level course where Tech Leads develop skills in technical leadership, product stewardship, and open source software development.
+Course material and automation system for SPEL, the graduate-level course where Tech Leads develop skills in technical leadership, product stewardship, and open source software development.
 
 ## [BOLT Workshop](https://github.com/oss-slu/workshop_bolt)
 

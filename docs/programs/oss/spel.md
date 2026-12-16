@@ -1,12 +1,12 @@
 ---
-id: dossp
-title: Developing Open Source Software Products
+id: spel
+title: Software Product Engineering Leadership
 custom_edit_url: null
 ---
 
 **Lead the next generation of software developers.**
 
-DOSSP is an experiential learning course where graduate students serve as Tech Leads, mentoring undergraduate teams while developing real-world open source software products. The course combines technical leadership, product stewardship, and software development. As the open source maintainer for their product, each Tech Lead defines product vision, shapes community strategy, and drives execution across the full development lifecycle.
+Software Product Engineering Leadership (SPEL), formerly Developing Open Source Software Products, is an experiential learning course where graduate students serve as Tech Leads, mentoring undergraduate teams while developing real-world open source software products. The course combines technical leadership, product stewardship, and software development. As the open source maintainer for their product, each Tech Lead defines product vision, shapes community strategy, and drives execution across the full development lifecycle.
 
 <details>
 <summary>Who Should Apply</summary>
@@ -80,8 +80,8 @@ Seats are limited. We encourage interested students to apply early and reach out
 
 Complete the [application form](https://forms.gle/vZuevsy25VGkBEJbA).
 
-All selected Tech Leads must participate in the [Building Open Leadership Toolsets (BOLT) workshop](/programs/bolt) before the semester begins. The workshop runs daily from 12-5 p.m. across two week-long sessions. Each Tech Lead is matched with a product at the start of the workshop and uses the time to prepare fully for the role before the first day of classes.
+All selected Tech Leads must participate in the [Building Open Leadership Toolsets (BOLT) workshop](/programs/bolt) before the semester begins. The workshop meets daily in the afternoon across two approximately week-long sessions; meeting times shift with each offering (currently 4-6 p.m.). Each Tech Lead is matched with a product at the start of the workshop and uses the time to prepare fully for the role before the first day of classes.
 
-See [DOSSP Dates and Timeline](./dossp_dates) for the upcoming cohort schedule.
+See [SPEL Dates and Timeline](./spel_dates) for the upcoming cohort schedule.
 
 **Questions?** Contact us at [oss@slu.edu](mailto:oss@slu.edu). If you're unsure whether your background qualifies you for this program, we encourage you to apply. We value diverse perspectives and are happy to discuss how your unique skills and experience could contribute to our teams.

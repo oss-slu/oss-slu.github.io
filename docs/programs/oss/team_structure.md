@@ -20,7 +20,7 @@ Each week these developers deliver continuous improvements to their product, gai
 
 Each product team is led by a graduate student serving as Tech Lead. The Tech Lead guides students in their software engineering roles, coordinates with clients, and serves as the product maintainer.
 
-They enroll in a graduate course called [Developing Open Source Software Products](./dossp), scheduled to ensure they can meet with their teams and receive structured support for their leadership role. Beyond working with product teams, the course provides supplementary material on:
+They enroll in a graduate course called [Software Product Engineering Leadership](./spel), scheduled to ensure they can meet with their teams and receive structured support for their leadership role. Beyond working with product teams, the course provides supplementary material on:
 
 - Managing team dynamics
 - Building open source communities

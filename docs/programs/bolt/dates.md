@@ -6,20 +6,25 @@ custom_edit_url: null
 
 This page outlines upcoming and past BOLT workshop sessions. BOLT runs before each semester to prepare incoming Tech Leads.
 
-## Upcoming: Summer 2026
+## Upcoming: Winter 2026-27
 
-- **Session:** Mid-August 2026 (details TBD)
-- **Prepares for:** Fall 2026 semester (classes begin August 19)
+- **Session 1:** December 15-17, 2026
+- **Session 2:** January 4-7, 2027
+- **Prepares for:** Spring 2027 semester (classes begin January 11)
 
-A May session may also be offered if there is interest. Contact [oss@slu.edu](mailto:oss@slu.edu) for the latest information.
+Contact [oss@slu.edu](mailto:oss@slu.edu) for the latest information.
 
 ## Session Format
 
-Each BOLT session covers ten themes across approximately two weeks of half-day sessions (typically 1:00-5:00 PM). A break between the two halves gives participants time for independent deep-dive work on their assigned projects. The break length varies by session, from a weekend to a full week.
+Each BOLT session covers ten themes across two approximately week-long blocks of afternoon sessions. Meeting times shift with each offering; the current session meets 4:00-6:00 PM. A break between the two halves gives participants time for independent deep-dive work on their assigned projects. The break length varies by session, from a weekend to a full week.
 
 See [Workshop Content](/programs/bolt/workshop) for detailed themes and artifacts.
 
 ## Past Sessions
+
+### Summer 2026 (Fall 2026 cohort)
+
+- **Session:** August 10-14, 2026
 
 ### Winter 2025-26 (Spring 2026 cohort)
 

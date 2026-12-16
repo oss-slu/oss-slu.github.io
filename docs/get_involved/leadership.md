@@ -1,6 +1,6 @@
 ---
 id: leadership
-title: Developing Open Source Software Products
+title: Software Product Engineering Leadership
 custom_edit_url: null
 ---
 
@@ -19,9 +19,9 @@ Join our experiential learning program where graduate students serve as Tech Lea
 
 </details>
 
-[Full course details, requirements, and benefits ⇨](/programs/oss/dossp)
+[Full course details, requirements, and benefits ⇨](/programs/oss/spel)
 
-[Dates and timeline ⇨](/programs/oss/dossp_dates)
+[Dates and timeline ⇨](/programs/oss/spel_dates)
 
 **Apply now:** Complete the [application form](https://forms.gle/vZuevsy25VGkBEJbA).
 

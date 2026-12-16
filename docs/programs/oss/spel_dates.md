@@ -1,21 +1,25 @@
 ---
-id: dossp_dates
-title: DOSSP Dates & Timeline
+id: spel_dates
+title: SPEL Dates & Timeline
 custom_edit_url: null
 ---
 
 This page outlines key dates for the Tech Lead application process and the required pre-semester workshop.
 
-## Upcoming: Fall 2026
+## Upcoming: Spring 2027
 
-- **Application Deadline:** July 30, 2026
-- **Selection Notification:** Rolling, starting April 2026
-- **BOLT Workshop:** Mid-August 2026 (details TBD); a May session may also be offered if there is interest
-- **Classes Begin:** Wednesday, August 19, 2026
+- **BOLT Workshop Session 1:** December 15-17, 2026
+- **BOLT Workshop Session 2:** January 4-7, 2027
+- **Classes Begin:** Monday, January 11, 2027
 
 Seats are limited. We encourage interested students to apply early. Contact [oss@slu.edu](mailto:oss@slu.edu) with any questions.
 
 ## Past Cohorts
+
+### Fall 2026
+
+- **Selection Notification:** Rolling, starting April 2026
+- **BOLT Workshop:** August 10-14, 2026
 
 ### Spring 2026
 
@@ -39,5 +43,5 @@ Seats are limited. We encourage interested students to apply early. Contact [oss
 - **BOLT Workshop:** August 5-16, 2024
 
 :::note
-Tech Lead cohorts before Fall 2024 were not part of the DOSSP course. The Tech Lead role has been part of the program since Fall 2022.
+Tech Lead cohorts before Fall 2024 were not part of the SPEL course. The Tech Lead role has been part of the program since Fall 2022.
 :::
