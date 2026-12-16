@@ -11,7 +11,7 @@ BOLT is open to multiple audiences. Find the pathway that fits.
 
 Individuals selected as Tech Leads for the Opening Skills and Solutions program must participate in the BOLT workshop. This training provides essential preparation for their leadership responsibilities.
 
-See [Developing Open Source Software Products (DOSSP)](/programs/oss/dossp) for full details on the Tech Lead role and how to apply.
+See [Software Product Engineering Leadership (SPEL)](/programs/oss/spel) for full details on the Tech Lead role and how to apply.
 
 </details>
 
@@ -31,7 +31,7 @@ Research labs or other groups interested in BOLT training should contact us to d
 
 ## Apply
 
-**Tech Lead applicants:** Complete the [DOSSP application form](https://forms.gle/vZuevsy25VGkBEJbA). Accepted Tech Leads are automatically enrolled in the next BOLT session.
+**Tech Lead applicants:** Complete the [SPEL application form](https://forms.gle/vZuevsy25VGkBEJbA). Accepted Tech Leads are automatically enrolled in the next BOLT session.
 
 **Open applicants:** Contact [oss@slu.edu](mailto:oss@slu.edu) to inquire about available spots for the upcoming session.
 

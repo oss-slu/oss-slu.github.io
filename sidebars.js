@@ -47,10 +47,10 @@ const sidebars = {
                 },
                 {
                   type: 'category',
-                  label: 'Developing OSS Products',
-                  link: { type: 'doc', id: 'programs/oss/dossp' },
+                  label: 'Software Product Engineering Leadership',
+                  link: { type: 'doc', id: 'programs/oss/spel' },
                   items: [
-                    { type: 'doc', id: 'programs/oss/dossp_dates', label: 'Dates & Timeline' },
+                    { type: 'doc', id: 'programs/oss/spel_dates', label: 'Dates & Timeline' },
                   ]
                 },
                 { type: 'doc', id: 'programs/oss/get_involved' },

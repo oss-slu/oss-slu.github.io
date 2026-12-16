@@ -79,7 +79,10 @@ const config = {
           { from: '/connect_with/open_science', to: '/get_involved/open_science' },
           { from: '/connect_with/donate', to: '/get_involved/donate' },
           // Tech Lead Dates moved from Get Involved to Programs
-          { from: '/get_involved/tech_lead_dates', to: '/programs/oss/dossp_dates' },
+          { from: '/get_involved/tech_lead_dates', to: '/programs/oss/spel_dates' },
+          // DOSSP renamed to SPEL (Software Product Engineering Leadership), Dec 2026
+          { from: '/programs/oss/dossp', to: '/programs/oss/spel' },
+          { from: '/programs/oss/dossp_dates', to: '/programs/oss/spel_dates' },
         ],
       },
     ],
