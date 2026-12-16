@@ -12,7 +12,7 @@ Each guide provides role-specific orientation, expectations, and resources for p
 
 The Developer Handbook covers onboarding, development workflows, team collaboration practices, and technical standards for students contributing to open source products.
 
-## [Tech Leads](https://github.com/oss-slu/handbook_tech_lead)
+## [Tech Leads and Maintainers](https://github.com/oss-slu/handbook_tech_lead)
 
 The Tech Lead Handbook covers product stewardship, team coordination, code review practices, and the leadership responsibilities of graduate students serving as Tech Leads.
 

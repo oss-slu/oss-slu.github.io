@@ -36,7 +36,7 @@ The Entrepreneurship and Research tracks require an approved plan of action from
 This isn't another awkward group project. You'll work in small, focused teams within a structured program that mirrors industry practices and sets teams up for success.
 
 - **Clear Roles and Accountability**: Defined responsibilities and structured collaboration processes
-- **Professional Mentorship**: Experienced graduate student Tech Leads provide code review, guidance, and hands-on learning
+- **Professional Mentorship**: Experienced graduate student Tech Leads and Maintainers provide code review, guidance, and hands-on learning
 - **Industry-Standard Workflows**: Sprint planning, milestone tracking, stakeholder communication, version control, and testing practices
 - **Conflict Resolution**: Built-in processes to address challenges before they derail progress
 - **Professional Development**: Technical best practices alongside soft skills development and teamwork

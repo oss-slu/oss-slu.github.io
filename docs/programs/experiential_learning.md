@@ -23,7 +23,7 @@ Our flagship program connects students as developers with real-world software de
 
 ### Building Open Leadership Toolsets (BOLT)
 
-BOLT is an intensive workshop designed to equip participants with essential skills and knowledge needed to lead open source software projects, particularly in research contexts. Offered strategically every summer and winter before classes begin, BOLT ensures that new graduate student Tech Leads are fully prepared to guide their teams from day one.
+BOLT is an intensive workshop designed to equip participants with essential skills and knowledge needed to lead open source software projects, particularly in research contexts. Offered strategically every summer and winter before classes begin, BOLT ensures that new graduate student Tech Leads and Maintainers are fully prepared to guide their teams from day one.
 
 [Discover BOLT Workshop details →](/programs/bolt)
 

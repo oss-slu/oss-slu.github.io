@@ -4,7 +4,7 @@ title: SPEL Dates & Timeline
 custom_edit_url: null
 ---
 
-This page outlines key dates for the Tech Lead application process and the required pre-semester workshop.
+This page outlines key dates for the Tech Lead and Maintainer application process and the required pre-semester workshop.
 
 ## Upcoming: Spring 2027
 

@@ -21,7 +21,7 @@ The primary goals of the OSPO are:
 
 1. **Project-based Courses:** Courses that primarily rely on hands-on software development projects as a teaching mechanism, such as senior capstone courses or software engineering courses.
 
-2. **Tech Leads:** Experienced developers or mentors who can guide and oversee the project teams, provide technical expertise, and ensure adherence to best practices.
+2. **Tech Leads and Maintainers:** Experienced developers or mentors who can guide and oversee the project teams, provide technical expertise, and ensure adherence to best practices. As Maintainers, they are responsible for the products the teams work on.
 
 3. **Program Director:** A dedicated program director to manage the OSPO, coordinate activities, and oversee the overall operation, with a budget to support their salary.
 
@@ -85,21 +85,21 @@ At the start of the semester, students are presented with project options and as
 
 While objectives 1 and 2 can be programmed, objective 3 is subjective and relies heavily on the instructor's familiarity with students' skills. In our case, team formation is done manually, but in the future, this process can be improved by programmatically assigning students to teams based on the identified objectives.
 
-Once tentative teams are formed, all students interview with project-specific tech leads. This serves several purposes: enrolled students practice their interviewing skills, tech leads meet members of their team and can voice concerns, and tech leads practice being interviewers. Interview feedback allows the instructor to make team adjustments if necessary.
+Once tentative teams are formed, all students interview with project-specific Tech Leads. This serves several purposes: enrolled students practice their interviewing skills, Tech Leads meet members of their team and can voice concerns, and Tech Leads practice being interviewers. Interview feedback allows the instructor to make team adjustments if necessary.
 
 #### Development Process (Sprints, Pull Requests, Code Reviews)
 
-Prior to the project start, tech leads create GitHub issues describing various development tasks that need to be completed. Once teams are formed, software development commences. The work is divided into 2-week sprints. During each sprint, each developer is responsible for resolving one issue in their GitHub repository.
+Prior to the project start, Maintainers create GitHub issues describing various development tasks that need to be completed. Once teams are formed, software development commences. The work is divided into 2-week sprints. During each sprint, each developer is responsible for resolving one issue in their GitHub repository.
 
 We utilize "trunk-based" development to keep the process simple and manageable for the students. Each student creates a branch from the main branch of their project repository and works on their selected issue in that branch, pushing their branch to the remote repository occasionally.
 
-At the end of week 1, each student is required to submit a draft pull request, demonstrating their progress. At the end of week 2, the work-in-progress pull request is converted to a pull request. The tech lead and other teammates review the pull request, providing comments and requesting changes if needed. Once all comments are addressed, the tech lead merges the pull request into the main branch. To earn credit for week 2, the student's pull request must be merged into the main branch by the deadline.
+At the end of week 1, each student is required to submit a draft pull request, demonstrating their progress. At the end of week 2, the work-in-progress pull request is converted to a pull request. The Maintainer and other teammates review the pull request, providing comments and requesting changes if needed. Once all comments are addressed, the Maintainer merges the pull request into the main branch. To earn credit for week 2, the student's pull request must be merged into the main branch by the deadline.
 
 #### Known Challenges
 
 1. **Fair Work Distribution:** The assessment of students' progress and accomplishments is based on the successful resolution of one issue during the 2-week sprint, with demonstrable progress at the end of week 1. Therefore, the issues/tasks need to be scoped to roughly equivalent amounts of work to keep the work distribution fair across teammates. Occasionally, a task may be too challenging to resolve within one 2-week sprint. Timely communication between all involved parties becomes a primary tool for identifying these cases. In such cases, the task continues into the next sprint, and the student receives credit for their effort.
 
-2. **Team Mentality:** Our approach highlights individual accountability toward a common goal, and initially, students working on their individual tasks may not feel like a team. Most students are focused on getting their task completed to receive class credit for their work. Over time, students start reaching out to each other for help, as observed in our Slack workspace. There may also be in-person interactions that help create a sense of teamwork. To encourage and support students in helping each other, we have created an awards system: once a month, I recognize students nominated by their tech leads for their above-and-beyond contributions to team progress. This is an in-class recognition, where the student receives a recognition certificate and a coupon that can be redeemed for extra credit or a prize at the end of the semester.
+2. **Team Mentality:** Our approach highlights individual accountability toward a common goal, and initially, students working on their individual tasks may not feel like a team. Most students are focused on getting their task completed to receive class credit for their work. Over time, students start reaching out to each other for help, as observed in our Slack workspace. There may also be in-person interactions that help create a sense of teamwork. To encourage and support students in helping each other, we have created an awards system: once a month, I recognize students nominated by their Tech Leads for their above-and-beyond contributions to team progress. This is an in-class recognition, where the student receives a recognition certificate and a coupon that can be redeemed for extra credit or a prize at the end of the semester.
 
 #### Success Metrics
 
@@ -107,7 +107,7 @@ At the end of week 1, each student is required to submit a draft pull request, d
 2. **Student Feedback Survey:** We have developed a student survey where students rate various aspects of the process. While subjective, these ratings provide useful perspectives on which aspects of the process are more successful than others. The specific areas students are asked to rate include:
     - Clarity of project goals
     - Team communication
-    - Tech leads
+    - Tech Leads
     - Value of the course
     - Their own involvement in the course
 
@@ -128,7 +128,7 @@ Volunteers contact us in person and by email, asking how they can get involved. 
 
 #### Integrating Volunteers with the Core Team
 
-The project tech lead assigns the issue to the volunteer, who works on the issue in their fork. Once completed, the volunteer submits a pull request to merge the code from their forked repository to the main branch of the original repository. The team (people with write access to the original repository) reviews the pull request, makes comments (asks for changes if appropriate), and addresses all comments. After all comments are addressed, the tech lead merges the pull request into the main branch, and the volunteer becomes an official contributor to the project.
+The project's Maintainer assigns the issue to the volunteer, who works on the issue in their fork. Once completed, the volunteer submits a pull request to merge the code from their forked repository to the main branch of the original repository. The team (people with write access to the original repository) reviews the pull request, makes comments (asks for changes if appropriate), and addresses all comments. After all comments are addressed, the tech lead merges the pull request into the main branch, and the volunteer becomes an official contributor to the project.
 
 We invite our volunteers to join the OSPO's Slack workspace and their specific project channel within that workspace. Slack provides volunteers with a faster way to communicate with the main development team and feel more integrated with the project.
 
@@ -284,7 +284,7 @@ This project was successful based on the following success metrics (as described
 - The project is actively used by the client (success metric from the [Project Selection, Deliveray, and Support](#1-project-selection-delivery-and-support) section)
 - All students working on these projects received top grades (success metric from the [Software Development with Enrolled Students](#2-software-development-with-enrolled-students) section)
 - COLR staff applied for an NEH Digital Humanities Advancement Grant to continue their studies, based on the preliminary tools we built (success metric from the [Faculty Outreach](#5-faculty-outreach) section)
-- Tech lead from this project received a job offer from COLR (success metric from the [Industry Outreach](#6-industry-outreach) section)
+- The Tech Lead from this project received a job offer from COLR (success metric from the [Industry Outreach](#6-industry-outreach) section)
 
 #### MeltShiny
 

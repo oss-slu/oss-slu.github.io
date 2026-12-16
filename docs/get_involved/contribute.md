@@ -29,7 +29,7 @@ Write code, fix bugs, test features, improve documentation, or help with design 
 
 **For SLU undergraduates** enrolled in the CS capstone.
 
-Turn your required capstone course into career-launching experience. You'll build production software for real clients on a structured team with a graduate student Tech Lead. You automatically join our paid developer bench for ongoing work opportunities.
+Turn your required capstone course into career-launching experience. You'll build production software for real clients on a structured team with a graduate student Tech Lead and Maintainer. You automatically join our paid developer bench for ongoing work opportunities.
 
 <details>
 <summary>More info...</summary>
@@ -47,7 +47,7 @@ Turn your required capstone course into career-launching experience. You'll buil
 
 **For SLU graduate students** with strong technical skills and leadership potential.
 
-Serve as Tech Lead for a capstone software development team. Architect solutions, mentor undergraduates, coordinate with clients, and maintain an open source product. Includes a stipend, academic credit, and paid development opportunities.
+Serve as Tech Lead for a capstone software development team. Architect solutions, mentor undergraduates, coordinate with clients, and serve as Maintainer of an open source product. Includes a stipend, academic credit, and paid development opportunities.
 
 <details>
 <summary>More info...</summary>
@@ -60,7 +60,7 @@ Serve as Tech Lead for a capstone software development team. Architect solutions
 
 </details>
 
-[Apply to be a Tech Lead ⇨](./leadership.md)
+[Apply to be a Tech Lead and Maintainer ⇨](./leadership.md)
 
 ## Mentor the Next Generation
 

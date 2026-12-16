@@ -7,11 +7,11 @@ custom_edit_url: null
 BOLT is open to multiple audiences. Find the pathway that fits.
 
 <details>
-<summary>Required for Tech Leads</summary>
+<summary>Required for Tech Leads and Maintainers</summary>
 
 Individuals selected as Tech Leads for the Opening Skills and Solutions program must participate in the BOLT workshop. This training provides essential preparation for their leadership responsibilities.
 
-See [Software Product Engineering Leadership (SPEL)](/programs/oss/spel) for full details on the Tech Lead role and how to apply.
+See [Software Product Engineering Leadership (SPEL)](/programs/oss/spel) for full details on the Tech Lead and Maintainer role and how to apply.
 
 </details>
 

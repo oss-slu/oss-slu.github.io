@@ -15,9 +15,9 @@ Join a capstone team and work as a software engineer on real client projects whi
 
 ## For Graduate Students
 
-Lead product teams as a Tech Lead, developing both technical and leadership skills while guiding undergraduate developers and coordinating with clients.
+Lead product teams as a Tech Lead and Maintainer, developing both technical and leadership skills while guiding undergraduate developers and coordinating with clients.
 
-**[Apply for Tech Lead Roles →](/get_involved/leadership)**
+**[Apply for Tech Lead and Maintainer Roles →](/get_involved/leadership)**
 
 ![undergraduate developers and graduate student leaders collaborating](/img/grad_and_undergrads_collab.jpg)
 

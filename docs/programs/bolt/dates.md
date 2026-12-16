@@ -4,7 +4,7 @@ title: BOLT Dates & Timeline
 custom_edit_url: null
 ---
 
-This page outlines upcoming and past BOLT workshop sessions. BOLT runs before each semester to prepare incoming Tech Leads.
+This page outlines upcoming and past BOLT workshop sessions. BOLT runs before each semester to prepare incoming Tech Leads and Maintainers.
 
 ## Upcoming: Winter 2026-27
 

@@ -4,7 +4,7 @@ title: Industry Fellows Program
 custom_edit_url: null
 ---
 
-Our Industry Fellows Program bridges the gap between academic learning and professional practice by pairing seasoned industry professionals with student development teams. Fellows work primarily with graduate students who serve as Tech Leads for capstone projects, while also providing guidance to undergraduate students enrolled in our CS capstone course.
+Our Industry Fellows Program bridges the gap between academic learning and professional practice by pairing seasoned industry professionals with student development teams. Fellows work primarily with graduate students who serve as Tech Leads and Maintainers for capstone projects, while also providing guidance to undergraduate students enrolled in our CS capstone course.
 
 ![Industry Fellows provide hands-on mentorship to graduate Tech Leads, developing the next generation of technical leaders through collaborative problem-solving and professional guidance. Here, noted speaker, author, and developer relations expert Jessica Kerr reviews code with graduate student Siri Chandana Garimella, a Tech Lead for Open Source with SLU.](/img/siri-jessitron.jpg)
 

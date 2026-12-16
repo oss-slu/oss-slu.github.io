@@ -10,7 +10,7 @@ Open Source with SLU partners with companies, nonprofits, community groups, and 
 
 **You have a software need. We have development teams.**
 
-Propose a project and get a dedicated team of emerging developers, guided by a graduate Tech Lead and faculty mentors, building your software over a full academic year. All work is open source by default, with options for sponsored proprietary development.
+Propose a project and get a dedicated team of emerging developers, guided by a graduate Tech Lead and Maintainer alongside faculty mentors, building your software over a full academic year. All work is open source by default, with options for sponsored proprietary development.
 
 <details>
 <summary>More info...</summary>

@@ -16,9 +16,9 @@ Each week these developers deliver continuous improvements to their product, gai
 </details>
 
 <details>
-<summary>Near-Peer Leadership (Tech Leads)</summary>
+<summary>Near-Peer Leadership (Tech Leads and Maintainers)</summary>
 
-Each product team is led by a graduate student serving as Tech Lead. The Tech Lead guides students in their software engineering roles, coordinates with clients, and serves as the product maintainer.
+Each product team is led by a graduate student serving as Tech Lead and Maintainer. As Tech Lead, they guide students in their software engineering roles and coordinate with clients; as Maintainer, they steward the product, or set of products, the team works on.
 
 They enroll in a graduate course called [Software Product Engineering Leadership](./spel), scheduled to ensure they can meet with their teams and receive structured support for their leadership role. Beyond working with product teams, the course provides supplementary material on:
 
@@ -68,7 +68,7 @@ Beyond direct project oversight, faculty contribute to curriculum development an
 
 **Development Path:** Students can progress from capstone team members to sponsored developers, gaining increasing responsibility and compensation while building deeper technical expertise.
 
-**Leadership Path:** Outstanding undergraduate developers may advance to Tech Lead roles as graduate students, developing management and mentorship skills alongside technical growth.
+**Leadership Path:** Outstanding undergraduate developers may advance to Tech Lead and Maintainer roles as graduate students, developing management and mentorship skills alongside technical growth.
 
 **Professional Transition:** All roles provide direct pathways to industry positions, with graduates entering the workforce as experienced developers rather than entry-level programmers.
 
