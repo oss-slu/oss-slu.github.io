@@ -25,7 +25,7 @@ function HomepageHeader() {
         {/* <div className={styles.buttons}>
           <Link
             className="button button--secondary button--lg"
-            to="/connect_with/community"
+            to="/get_involved/community"
           >
             Join our community
           </Link>
@@ -41,7 +41,7 @@ function HomepageHeader() {
         {/* <div className={styles.buttons}>
           <Link
             className="button button--secondary button--lg"
-            to="/connect_with/donate"
+            to="/get_involved/donate"
           >
             Consult with OSS
           </Link>

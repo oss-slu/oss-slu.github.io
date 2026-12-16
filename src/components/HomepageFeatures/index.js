@@ -35,7 +35,7 @@ const FeatureList = [
     description: (
       <>
         <p>We are open to new project requests. Learn more on our{" "}
-        <a href="/connect_with/solutions">software request page</a>.<br/>
+        <a href="/get_involved/solutions">software request page</a>.<br/>
           We are especially interested in projects<br/>
             supporting researchers,<br/>
             focused on research outcomes,<br/>
