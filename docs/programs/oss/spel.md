@@ -6,7 +6,7 @@ custom_edit_url: null
 
 **Lead the next generation of software developers.**
 
-Software Product Engineering Leadership (SPEL, formerly DOSSP) is an experiential learning course where graduate students serve as Tech Leads, mentoring undergraduate teams while developing real-world open source software products. The course combines technical leadership, product stewardship, and software development. As the open source maintainer for their product, each Tech Lead defines product vision, shapes community strategy, and drives execution across the full development lifecycle.
+Software Product Engineering Leadership (SPEL), formerly Developing Open Source Software Products, is an experiential learning course where graduate students serve as Tech Leads, mentoring undergraduate teams while developing real-world open source software products. The course combines technical leadership, product stewardship, and software development. As the open source maintainer for their product, each Tech Lead defines product vision, shapes community strategy, and drives execution across the full development lifecycle.
 
 <details>
 <summary>Who Should Apply</summary>
