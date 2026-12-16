@@ -4,7 +4,7 @@ title: Workshop Content
 custom_edit_url: null
 ---
 
-BOLT prepares participants to lead open source software projects by building a personalized maintainer toolkit. By the end of the workshop, each participant walks away with a project-specific set of plans, templates, and guidelines they can use immediately to succeed as a Tech Lead or open source maintainer.
+BOLT prepares participants to lead open source software projects by building a personalized maintainer toolkit. By the end of the workshop, each participant walks away with a project-specific set of plans, templates, and guidelines they can use immediately to succeed as a Tech Lead and Maintainer, or as an open source maintainer elsewhere.
 
 ## Workshop Themes
 
@@ -13,7 +13,7 @@ The workshop is organized around ten themes, each building on the last. Sessions
 <details>
 <summary>Introduction and Project Matching</summary>
 
-Participants meet their assigned open source products, explore the repository, verify access, and define their maintainer role.
+Participants meet their assigned open source products, explore the repository, verify access, and define their Maintainer role.
 
 **Artifacts:** Project assignment record, project first impressions, maintainer role definition
 

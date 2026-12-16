@@ -22,7 +22,7 @@ You can also contribute to projects outside the capstone — pick up issues, bui
 
 ## SLU Graduate Students
 
-Lead a capstone software development team as a Tech Lead — coordinate with clients, mentor undergraduates, and serve as maintainer for an open source product. [Become a Tech Lead ⇨](../get_involved/leadership.md)
+Lead a capstone software development team as a Tech Lead and Maintainer — coordinate with clients, mentor undergraduates, and serve as Maintainer for an open source product. [Become a Tech Lead and Maintainer ⇨](../get_involved/leadership.md)
 
 Graduate students can also mentor developers, contribute to projects, and engage with our research consulting services. [Mentor new developers ⇨](../get_involved/mentoring.md)
 

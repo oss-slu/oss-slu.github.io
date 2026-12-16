@@ -15,7 +15,7 @@ Our comprehensive digital library provides self-service guidance for common open
 
 * **Open Science Foundations**: Comprehensive introduction to open science principles, practices, and benefits for researchers
 * **How-to Guides**: Step-by-step instructions for licensing software, setting up repositories, creating contributor guidelines, and establishing sustainable development workflows
-* **Role Handbooks**: Detailed resources for our clients, Tech Leads, product team members, community contributors, and other key roles in open source projects
+* **Role Handbooks**: Detailed resources for our clients, Tech Leads and Maintainers, product team members, community contributors, and other key roles in open source projects
 * **Program Playbooks**: Strategic frameworks for launching research software initiatives, building academic-industry partnerships, and scaling open source communities
 
 </details>

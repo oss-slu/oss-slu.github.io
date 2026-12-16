@@ -81,11 +81,11 @@ GitHub is a platform that has git at the core. All changes to our project source
 
 Active contributors who make five or more contributions can join [the oss-slu GitHub organization](https://github.com/oss-slu), gaining enhanced collaboration access and formal recognition of their involvement. Organization members enjoy streamlined code review processes, direct access to project repositories, and deeper integration with development teams.
 
-To request membership, send a Slack message to the current Tech Lead of your project(s) with links to at least five resolved issues or merged pull requests. Applications are typically reviewed within two weeks, during the academic year. If you reach out during summer or winter breaks, it may take us a little longer to respond. Once approved, you'll gain write access to repositories and can take on greater responsibility in project development and community leadership.
+To request membership, send a Slack message to the current Tech Lead and Maintainer of your project(s) with links to at least five resolved issues or merged pull requests. Applications are typically reviewed within two weeks, during the academic year. If you reach out during summer or winter breaks, it may take us a little longer to respond. Once approved, you'll gain write access to repositories and can take on greater responsibility in project development and community leadership.
 
 ### Contributor Roles
 
-Software development requires wearing many hats. We recognize diverse contributions through specialized badges on our Contributors page. These roles reflect the cross-functional skills required to build effective software. Getting a contributor role badge requires nomination by the current Tech Lead. 
+Software development requires wearing many hats. We recognize diverse contributions through specialized badges on our Contributors page. These roles reflect the cross-functional skills required to build effective software. Getting a contributor role badge requires nomination by the project's current Maintainer. 
 
 #### Code Billiken
 
@@ -113,5 +113,5 @@ Community Builders foster engagement and growth within our contributor network. 
 
 ### Opening Career Pathways
 
-These roles reflect that successful open-source projects need diverse skills beyond programming. We value all forms of meaningful contribution to our community and projects, and recognize that they can lead to interesting career opportunities. If you are interested in getting a badge but are not sure where to begin you can read our Roles Guidebooks or have a conversation with the current Tech Lead on a project.
+These roles reflect that successful open-source projects need diverse skills beyond programming. We value all forms of meaningful contribution to our community and projects, and recognize that they can lead to interesting career opportunities. If you are interested in getting a badge but are not sure where to begin you can read our Roles Guidebooks or have a conversation with the current Maintainer of a project.
 

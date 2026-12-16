@@ -6,7 +6,7 @@ custom_edit_url: null
 
 ## Lead the Next Generation of Software Developers
 
-Join our experiential learning program where graduate students serve as Tech Leads, mentoring undergraduate teams while developing real-world open source software products. This course combines technical leadership, project management, and software development in a dynamic, collaborative environment.
+Join our experiential learning program where graduate students serve as Tech Leads and Maintainers, mentoring undergraduate teams while developing real-world open source software products. This course combines technical leadership, project management, and software development in a dynamic, collaborative environment.
 
 <details>
 <summary>Highlights</summary>

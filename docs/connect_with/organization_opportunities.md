@@ -8,7 +8,7 @@ Corporate partners, nonprofits, and institutional collaborators can engage with 
 
 ## Build Software Together
 
-Propose a software project and get a dedicated student development team, guided by experienced mentors and tech leads. Your project becomes a learning platform for students and a real product for your organization. [Propose a project ⇨](../get_involved/solutions.md)
+Propose a software project and get a dedicated student development team, guided by a graduate Tech Lead and Maintainer alongside experienced mentors. Your project becomes a learning platform for students and a real product for your organization. [Propose a project ⇨](../get_involved/solutions.md)
 
 ## Discover Emerging Talent
 

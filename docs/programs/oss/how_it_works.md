@@ -40,14 +40,14 @@ Student teams work on open source products in semester-long iterations inspired 
 - **Team meetings** for planning, code review, and problem-solving
 - **Client collaboration** to demonstrate progress and gather feedback
 - **Continuous development** with ongoing testing and quality assurance
-- **Faculty and Tech Lead support** for technical guidance and mentorship
+- **Support from faculty and from Tech Leads and Maintainers** for technical guidance and mentorship
 
 </details>
 
 <details>
 <summary>Between Semesters</summary>
 
-Tech Leads work with clients during semester breaks to prepare for upcoming iterations:
+Tech Leads and Maintainers work with clients during semester breaks to prepare their products and teams for upcoming iterations:
 
 - Client discovery and requirements gathering
 - Architecture and development planning

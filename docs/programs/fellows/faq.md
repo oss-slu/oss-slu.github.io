@@ -67,7 +67,7 @@ A: Yes. The program creates networking opportunities with other Fellows, univers
 A: Typically, Fellows work with 1-3 students or one small team, depending on your availability and the needs of current projects.
 
 **Q: What's the difference between mentoring graduate and undergraduate students?**
-A: Graduate students (Tech Leads) receive mentoring focused on leadership, project management, and technical architecture. Undergraduate students receive guidance on technical skills, professional development, and career preparation.
+A: Graduate students (Tech Leads and Maintainers) receive mentoring focused on leadership, project management, and technical architecture. Undergraduate students receive guidance on technical skills, professional development, and career preparation.
 
 **Q: How often do I interact with students?**
 A: Interaction frequency varies but typically includes weekly or bi-weekly check-ins, code reviews as needed, and participation in the required semester events.
